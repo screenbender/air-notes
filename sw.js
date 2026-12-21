@@ -1,5 +1,5 @@
 const BASE = new URL("./", self.location.href).pathname;
-const CACHE = "air-notes-shell-v2";
+const CACHE = "air-notes-shell-v3";
 const SHELL = [
   BASE,
   `${BASE}index.html`,
@@ -35,10 +35,8 @@ self.addEventListener("fetch", (event) => {
   const isMediaPipe =
     url.pathname.startsWith(`${BASE}mediapipe/`) || url.pathname.startsWith(`${BASE}models/`);
 
-  if (isMediaPipe) {
-    event.respondWith(networkFirst(request));
-    return;
-  }
+  // Large WASM/model files must bypass Cache Storage on iOS Safari.
+  if (isMediaPipe) return;
 
   if (request.mode === "navigate") {
     event.respondWith(networkFirst(request));

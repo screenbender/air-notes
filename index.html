@@ -17,8 +17,8 @@
     <link rel="icon" type="image/png" sizes="32x32" href="/air-notes/icons/favicon-32.png" />
     <link rel="icon" type="image/png" sizes="192x192" href="/air-notes/icons/icon-192.png" />
     <title>Air Notes</title>
-    <script type="module" crossorigin src="/air-notes/assets/index-D5rWPCQ5.js"></script>
-    <link rel="stylesheet" crossorigin href="/air-notes/assets/index-BGh74I2z.css">
+    <script type="module" crossorigin src="/air-notes/assets/index-BROcbE9p.js"></script>
+    <link rel="stylesheet" crossorigin href="/air-notes/assets/index-cHpneFTi.css">
   </head>
   <body>
     <video id="camera" playsinline webkit-playsinline autoplay muted></video>
@@ -27,7 +27,10 @@
     <div id="hud">
       <button id="uiToggle" type="button" aria-expanded="false">Show UI</button>
       <div id="fps">60 fps</div>
-      <div id="status" hidden></div>
+      <div id="status" hidden>
+        <span id="statusText"></span>
+        <button id="retryBtn" type="button" hidden>Retry</button>
+      </div>
       <div id="clearHint" hidden>Hold peace sign to clear</div>
 
       <aside id="sheet">
