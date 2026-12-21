@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no"
+    />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Air Notes" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="description" content="Draw in the air and play a neon glass instrument." />
+    <link rel="manifest" href="/air-notes/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/air-notes/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/air-notes/icons/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/air-notes/icons/icon-192.png" />
+    <title>Air Notes</title>
+    <script type="module" crossorigin src="/air-notes/assets/index-D5rWPCQ5.js"></script>
+    <link rel="stylesheet" crossorigin href="/air-notes/assets/index-BGh74I2z.css">
+  </head>
+  <body>
+    <video id="camera" playsinline webkit-playsinline autoplay muted></video>
+    <canvas id="stage"></canvas>
+
+    <div id="hud">
+      <button id="uiToggle" type="button" aria-expanded="false">Show UI</button>
+      <div id="fps">60 fps</div>
+      <div id="status" hidden></div>
+      <div id="clearHint" hidden>Hold peace sign to clear</div>
+
+      <aside id="sheet">
+        <div class="row">
+          <button id="clearBtn" type="button">Clear</button>
+          <button id="undoBtn" type="button">Undo</button>
+        </div>
+        <label>
+          <span>Loop speed <b id="loopValue">3.0s</b></span>
+          <input id="loopSlider" type="range" min="1.2" max="8" step="0.1" value="3" />
+        </label>
+        <label>
+          <span>Scale</span>
+          <select id="scaleSelect"></select>
+        </label>
+        <label>
+          <span>Reverb <b id="reverbValue">42%</b></span>
+          <input id="reverbSlider" type="range" min="0" max="1" step="0.01" value="0.42" />
+        </label>
+        <label>
+          <span>Echo <b id="echoValue">28%</b></span>
+          <input id="echoSlider" type="range" min="0" max="1" step="0.01" value="0.28" />
+        </label>
+        <label>
+          <span>Volume <b id="volumeValue">82%</b></span>
+          <input id="volumeSlider" type="range" min="0" max="1" step="0.01" value="0.82" />
+        </label>
+        <button id="cameraToggle" type="button">Switch to Dark Canvas</button>
+        <p id="installTip">Install on iPhone: tap Share, then Add to Home Screen.</p>
+      </aside>
+    </div>
+
+    <div id="onboarding">
+      <div class="onboard-card">
+        <h1>Air Notes</h1>
+        <p>Tap to start camera, hand tracking, and sound. Pinch to draw, open your hand to pause, and hold a peace sign to clear.</p>
+        <button id="startBtn" type="button">Tap to Start</button>
+      </div>
+    </div>
+
+  </body>
+</html>

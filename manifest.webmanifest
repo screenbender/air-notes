@@ -1,0 +1,25 @@
+{
+  "name": "Air Notes",
+  "short_name": "Air Notes",
+  "description": "Draw neon strokes in the air and play a quantized glass synth.",
+  "start_url": "/air-notes/",
+  "scope": "/air-notes/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "/air-notes/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/air-notes/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
